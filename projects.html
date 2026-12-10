@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic, team, and personal projects built by Shreya Shetty: JobShield AI, AXIS, ScholarFind, and SmartSave.">
+  <title>Projects | Shreya Shetty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span>Shreya Shetty</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-menu"
+        >
+          <svg class="nav-toggle-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="primary-menu" class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+          <li><a href="projects.html" class="nav-link" aria-current="page">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-banner" aria-labelledby="projects-heading">
+      <div class="container page-banner-inner">
+        <div>
+          <span class="section-eyebrow">Project Showcase</span>
+          <h1 id="projects-heading">Projects</h1>
+          <p class="page-banner-desc">
+            A collection of academic, team, and personal projects exploring machine learning,
+            full-stack web development, and AI-assisted student tools.
+          </p>
+        </div>
+        <a href="resume.html" class="btn btn-soft">View Resume Summary</a>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Project list and filters">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+          <button type="button" class="filter-btn" data-project-filter="all" aria-pressed="true">All Projects (4)</button>
+          <button type="button" class="filter-btn" data-project-filter="ai-ml" aria-pressed="false">AI &amp; Machine Learning</button>
+          <button type="button" class="filter-btn" data-project-filter="react" aria-pressed="false">React &amp; TypeScript</button>
+          <button type="button" class="filter-btn" data-project-filter="python" aria-pressed="false">Python Backend</button>
+          <button type="button" class="filter-btn" data-project-filter="node" aria-pressed="false">Node.js &amp; Express</button>
+        </div>
+
+        <p id="project-filter-status" class="visually-hidden" aria-live="polite"></p>
+
+        <div class="projects-grid">
+          <!-- Project 1: JobShield AI -->
+          <article class="card project-card" data-project-tags="ai-ml,python">
+            <div class="project-preview" aria-label="Optional screenshot placeholder for JobShield AI">
+              <div class="project-preview-top">
+                <span class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span class="preview-label">Screenshot Placeholder</span>
+              </div>
+              <div class="preview-mock-title">JobShield AI &bull; Scam Prediction View</div>
+              <div class="preview-mock-bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="project-header">
+              <span class="project-type">Academic / ML Project</span>
+              <h2>JobShield AI</h2>
+              <p class="project-subtitle">AI-Based Fake Job Scam Detection System</p>
+            </div>
+
+            <p class="card-text">
+              Developed an AI-based system to identify potentially fraudulent job postings and
+              distinguish them from genuine opportunities. The system analyzes job descriptions and
+              uses machine learning techniques to predict whether a job posting is likely genuine or
+              potentially fraudulent.
+            </p>
+
+            <div>
+              <h3>Key Features</h3>
+              <ul class="project-features">
+                <li>Job description analysis</li>
+                <li>Genuine or potential scam prediction</li>
+                <li>Machine learning-based classification</li>
+                <li>Job offer document and image upload support</li>
+              </ul>
+            </div>
+
+            <div class="project-tech">
+              <span class="project-tech-label">Technologies Used</span>
+              <ul class="tag-list">
+                <li class="tag">Python</li>
+                <li class="tag">Flask</li>
+                <li class="tag">Machine Learning</li>
+                <li class="tag">Scikit-learn</li>
+                <li class="tag">TF-IDF</li>
+                <li class="tag">Logistic Regression</li>
+                <li class="tag">HTML, CSS &amp; JavaScript</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2: AXIS -->
+          <article class="card project-card" data-project-tags="ai-ml,react,python">
+            <div class="project-preview" aria-label="Optional screenshot placeholder for AXIS">
+              <div class="project-preview-top">
+                <span class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span class="preview-label">Screenshot Placeholder</span>
+              </div>
+              <div class="preview-mock-title">AXIS &bull; Placement Readiness Dashboard</div>
+              <div class="preview-mock-bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="project-header">
+              <span class="project-type">Team / Personal Project</span>
+              <h2>AXIS</h2>
+              <p class="project-subtitle">AI-Powered Career and Placement Readiness Platform</p>
+            </div>
+
+            <p class="card-text">
+              A career guidance and placement preparation platform designed to help beginners and
+              placement aspirants explore career opportunities, identify skill gaps and improve
+              their placement readiness using AI-powered assistance.
+            </p>
+
+            <div>
+              <h3>Key Features</h3>
+              <ul class="project-features">
+                <li>Career opportunity exploration for beginners and aspirants</li>
+                <li>Skill gap identification based on target roles</li>
+                <li>AI-powered placement readiness guidance</li>
+                <li>Structured preparation workflow with modern UI</li>
+              </ul>
+            </div>
+
+            <div class="project-tech">
+              <span class="project-tech-label">Technologies Used</span>
+              <ul class="tag-list">
+                <li class="tag">React</li>
+                <li class="tag">TypeScript</li>
+                <li class="tag">Tailwind CSS</li>
+                <li class="tag">Python FastAPI</li>
+                <li class="tag">Supabase</li>
+                <li class="tag">AI API Integration</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3: ScholarFind -->
+          <article class="card project-card" data-project-tags="ai-ml,react,node">
+            <div class="project-preview" aria-label="Optional screenshot placeholder for ScholarFind">
+              <div class="project-preview-top">
+                <span class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span class="preview-label">Screenshot Placeholder</span>
+              </div>
+              <div class="preview-mock-title">ScholarFind &bull; Eligibility &amp; Deadlines</div>
+              <div class="preview-mock-bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="project-header">
+              <span class="project-type">Academic / Team Project</span>
+              <h2>ScholarFind</h2>
+              <p class="project-subtitle">Scholarship Discovery and Eligibility Verification System</p>
+            </div>
+
+            <p class="card-text">
+              A scholarship discovery platform that helps students identify suitable scholarships
+              based on their academic qualifications, profile and eligibility requirements. It also
+              provides scholarship information, application guidance and deadline reminders.
+            </p>
+
+            <div>
+              <h3>Key Features</h3>
+              <ul class="project-features">
+                <li>Scholarship matching by academic qualifications and profile</li>
+                <li>Eligibility requirement verification</li>
+                <li>Scholarship information and application guidance</li>
+                <li>Deadline reminders for upcoming applications</li>
+              </ul>
+            </div>
+
+            <div class="project-tech">
+              <span class="project-tech-label">Technologies Used</span>
+              <ul class="tag-list">
+                <li class="tag">React</li>
+                <li class="tag">TypeScript</li>
+                <li class="tag">Tailwind CSS</li>
+                <li class="tag">Node.js</li>
+                <li class="tag">Express.js</li>
+                <li class="tag">SQLite</li>
+                <li class="tag">AI Integration</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 4: SmartSave -->
+          <article class="card project-card" data-project-tags="ai-ml,react,node">
+            <div class="project-preview" aria-label="Optional screenshot placeholder for SmartSave">
+              <div class="project-preview-top">
+                <span class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span class="preview-label">Screenshot Placeholder</span>
+              </div>
+              <div class="preview-mock-title">SmartSave &bull; Bookmark Collections</div>
+              <div class="preview-mock-bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="project-header">
+              <span class="project-type">Personal Project</span>
+              <h2>SmartSave</h2>
+              <p class="project-subtitle">Smart Bookmark Management Platform</p>
+            </div>
+
+            <p class="card-text">
+              A smart bookmark management application designed to help users save, organize, search
+              and manage useful web links. It includes categorized collections and AI-powered
+              bookmark summarization features.
+            </p>
+
+            <div>
+              <h3>Key Features</h3>
+              <ul class="project-features">
+                <li>Save, organize, search, and manage web links</li>
+                <li>Categorized bookmark collections</li>
+                <li>AI-powered bookmark summarization</li>
+                <li>Persistent link storage with MongoDB</li>
+              </ul>
+            </div>
+
+            <div class="project-tech">
+              <span class="project-tech-label">Technologies Used</span>
+              <ul class="tag-list">
+                <li class="tag">React</li>
+                <li class="tag">TypeScript</li>
+                <li class="tag">Node.js</li>
+                <li class="tag">Express.js</li>
+                <li class="tag">MongoDB</li>
+                <li class="tag">Google Gemini API</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Shreya Shetty</div>
+        <p class="footer-note">&copy; <span id="current-year">2026</span> Shreya Shetty. Personal Resume &amp; Bio-data Portfolio.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
